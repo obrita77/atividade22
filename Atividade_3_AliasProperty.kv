@@ -1,0 +1,21 @@
+<CalculatorWidget>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    BoxLayout:
+        Label:
+            text: 'Num1:'
+        TextInput:
+            text: str(root.num1)
+            on_text: root.num1 = int(self.text) if self.text.isdigit() else root.num1
+    
+    BoxLayout:
+        Label:
+            text: 'Num2:'
+        TextInput:
+            text: str(root.num2)
+            on_text: root.num2 = int(self.text) if self.text.isdigit() else root.num2
+    
+    Label:
+        text: 'Soma: ' + str(root.sum_result)

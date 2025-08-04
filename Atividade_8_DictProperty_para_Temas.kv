@@ -1,0 +1,23 @@
+<BoxLayout>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    Button:
+        text: 'Botão Primário'
+        background_color: app.app_theme['primary']
+        color: app.app_theme['secondary']
+    
+    Label:
+        text: 'Label Secundário'
+        color: app.app_theme['secondary']
+        canvas.before:
+            Color:
+                rgba: app.app_theme['primary']
+            Rectangle:
+                pos: self.pos
+                size: self.size
+    
+    Button:
+        text: 'Mudar Tema'
+        on_press: app.change_theme()

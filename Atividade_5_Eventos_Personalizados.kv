@@ -1,0 +1,21 @@
+<MyCustomWidget>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    TextInput:
+        id: input
+        size_hint_y: None
+        height: 40
+    
+    Button:
+        text: 'Atualizar Mensagem'
+        size_hint_y: None
+        height: 40
+        on_press: root.message = input.text
+    
+    Label:
+        text: 'Log: '
+        id: log_label
+    
+    on_message_changed: log_label.text = 'Log: Mensagem alterada para: ' + args[1]

@@ -1,0 +1,23 @@
+<StatusDisplayWidget>:
+    orientation: 'vertical'
+    padding: 10
+    
+    Label:
+        text: 'Status Atual: ' + (root.global_state.current_status if root.global_state else '')
+
+<StatusChangerWidget>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    TextInput:
+        hint_text: 'Novo status'
+        on_text: root.new_status = self.text
+        size_hint_y: None
+        height: 40
+    
+    Button:
+        text: 'Atualizar Status'
+        size_hint_y: None
+        height: 40
+        on_press: root.change_status()

@@ -1,0 +1,20 @@
+<AnimatedBox>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    Widget:
+        size_hint: None, None
+        size: root.box_size, root.box_size
+        canvas:
+            Color:
+                rgb: 0.2, 0.6, 0.9
+            Rectangle:
+                pos: self.pos
+                size: self.size
+    
+    Button:
+        text: 'Animar'
+        size_hint_y: None
+        height: 40
+        on_press: root.animate_box()

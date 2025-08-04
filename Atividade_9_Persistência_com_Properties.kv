@@ -1,0 +1,11 @@
+<PersistentCounter>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    Label:
+        text: 'Contador: ' + str(root.count)
+    
+    Button:
+        text: 'Incrementar'
+        on_press: root.increment()
